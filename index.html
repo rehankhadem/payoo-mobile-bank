@@ -1,35 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Payoo Mobile Bank</title>
-    <!-- daisy ui cdn -->
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-    <!-- tailwind cdn -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payoo Mobile Bank</title>
+  <!-- tailwind & DaisyUI Connect -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- CSS Connect -->
+  <link rel="stylesheet" href="./styles/style.css">
 </head>
-    <body class="bg-[#f4f5f7] h-[100vh] flex flex-col justify-center items-center">
-        <div class="h-[130px] w-[300px] bg-[url(./assets/bg.png)] bg-cover flex justify-center items-center">
-            <img src="./assets/Group.png" alt="">
-        </div>
-        <form class=" w-[350px] bg-white rounded-2xl p-8">
-            <div>
-                <label class="font-semibold" for="">Mobile Number</label>
-                <br/>
-                <input type="text" placeholder="Enter Your Number" id="mobile-number" class="input bg-[#f4f5f7] mt-3 rounded-3xl" />
-            </div>
-            <div class="mt-5">
-                <label class="font-semibold" for="">4 Digit Pin</label>
-                <br/>
-                <input type="text" placeholder="Enter 4 Digit Pin" id="pin-number" class="input bg-[#f4f5f7] mt-3 rounded-3xl" />
-            </div>
 
-            <button class="btn text-white bg-[#0874F2]  mt-5 w-full rounded-3xl" id="loginButton">Login</button>
-        </form>
+<body class="bg-[#F4F5F7] h-[100vh]  mx-auto flex flex-col justify-center items-center outfit-font">
+  <div class="max-w-md">
+    <div class="w-[320px] h-[140px] bg-cover bg-[url(./assets/bg.png)] mx-auto flex justify-center items-center">
+      <img src="./assets/Group.png" alt="">
+    </div>
+    <form class="p-8 bg-white rounded-3xl w-full">
+      <div>
+        <label class="">Mobile Number</label>
+        <input type="text" autocomplete="username" name="username" autocapitalize="none" placeholder="Enter your number"
+          id="username" spellcheck="false" class="block input rounded-full mb-4 mt-2 bg-[#f4f5f7]" />
+      </div>
+      <div>
+        <label class="">4 Digit Pin</label>
+        <input type="password" placeholder="Type here" id="pin-input"
+          class="block input rounded-full mb-4 mt-2 bg-[#f4f5f7]" />
+      </div>
+      <button type="button" id="loginBtn" class="btn w-full bg-[#0874F2] rounded-full text-white">Login
+      </button>
+    </form>
+  </div>
+  <script src="./script.js"></script>
+</body>
 
-
-        <!-- js scripts -->
-         <script src="./script.js"></script>
-    </body>
 </html>
